@@ -1,0 +1,118 @@
+body {
+    font: 16px/28px arial, sans-serif;
+    background-color: #8c8787;
+    color: #333;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    background-color: rgb(235, 232, 232);
+    border-radius: 10px;
+}
+
+.header {
+    padding: 10px;
+}
+
+.header .judul {
+    font-size: 70px;
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.header ul li {
+    display: inline-block;
+    margin-top: 25px;
+    margin-right: 5px;
+    font-size: 18px;
+
+}
+
+.header a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 4px;
+    background-color: rgb(16, 146, 206);
+}
+
+.header a:hover {
+    background-color: lightskyblue;
+    color: white;
+    border-radius: 5px;
+    
+}
+
+.hero {
+    height: 450px;
+    background-image:url(orang\ tidur.jpg);
+    background-size: cover;
+    background-position: 0px 0px;
+    border-top: 5px solid rgb(27, 76, 174);
+    border-bottom: 5px solid rgb(27, 76, 174);
+}
+
+.container-content {
+    background-color:rgb(235, 232, 232);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    flex-direction: column;
+}
+
+.img-mikir{
+    text-decoration: none;
+    font-weight: 600;
+    height: 200px;
+    width: 180px;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 16px 10px 22px 4px rgba(0,0,0,0.67);
+    -webkit-box-shadow: 16px 10px 22px 4px rgba(0,0,0,0.67);
+    -moz-box-shadow: 16px 10px 22px 4px rgba(0,0,0,0.67);
+}
+
+.content {
+    padding: 20px;
+}
+
+.content h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.content .penulis {
+    font-size: 12px;
+    margin-top: -5px;
+}
+
+.content .penulis a {
+    color: salmon;
+    text-decoration: none;
+}
+
+.content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.footer {
+    background-color: #333;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.footer .copy {
+    color: #aeaeae;
+    text-align: center;
+    font-size: 12px;
+
+}
+
+.isi {
+    
+    
+}
